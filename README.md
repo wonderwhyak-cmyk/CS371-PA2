@@ -1,4 +1,29 @@
 Final working PA2
+
+# PA2 – UDP Client/Server Protocol
+
+## Compile
+gcc pa2_task1.c -o pa2_task1 -pthread
+gcc pa2_task2.c -o pa2_task2 -pthread
+
+## Run server
+./pa2_task1 server
+
+## Run client
+./pa2_task1 client 127.0.0.1 12345 40 100000
+
+## Example Results
+
+Task 1 (packet loss under load)
+
+threads=34
+Total Lost Packets: 185143
+
+Task 2 (reliable protocol)
+
+threads=40
+Total ACKed Messages: 4000000
+
 Outputs when ran:
 
 hondoh@node0:~$ ls
